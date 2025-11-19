@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://dhugywfmvwlsk"]
+
+[ext_resource type="Script" uid="uid://cf4k7l6htd4lb" path="res://contador.gd" id="1_f72jp"]
+[ext_resource type="Texture2D" uid="uid://c8gfmtl0gllh2" path="res://sprites/sprite moeda/presunto.png" id="2_2ic0v"]
+
+[node name="contador" type="Node2D"]
+script = ExtResource("1_f72jp")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(-3, 30)
+texture = ExtResource("2_2ic0v")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 1.0
+offset_top = 4.0
+offset_right = 41.0
+offset_bottom = 27.0
+text = "0"

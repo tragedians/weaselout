@@ -1,0 +1,365 @@
+[gd_scene load_steps=33 format=3 uid="uid://ch157sqltndu6"]
+
+[ext_resource type="Texture2D" uid="uid://ujt1wwh5ebom" path="res://tela de menu/background/huasd.png" id="1_ap761"]
+[ext_resource type="Texture2D" uid="uid://dqe1t27t21eib" path="res://tela de menu/titulo do jogo/ererg.png" id="2_ap761"]
+[ext_resource type="Script" uid="uid://cpqf6rw70v3ys" path="res://tela de menu/script/script menu/iniciar_b.gd" id="3_ks34g"]
+[ext_resource type="Texture2D" uid="uid://ckxfr7rb7pcqh" path="res://tela de menu/seta/setadeginitiva.png" id="4_pe1e7"]
+[ext_resource type="FontFile" uid="uid://dacbv7rf0erhg" path="res://fonte/TrajanPro-Bold.otf" id="5_gopmp"]
+[ext_resource type="Texture2D" uid="uid://submmbyruwys" path="res://tela de menu/brilhoDoBotao/brilho1.png" id="6_xlca8"]
+[ext_resource type="Script" uid="uid://dgwxghjxnchqp" path="res://tela de menu/script/script menu/op+ºoes_b.gd" id="7_vcj8c"]
+[ext_resource type="Script" uid="uid://drpocgbuqqgiq" path="res://tela de menu/script/script menu/sair_b.gd" id="8_x07bg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dvhws"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_21bf5"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s68oa"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dyv8x"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2h4g3"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="Animation" id="Animation_w8dh4"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("brilho:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_gle6l"]
+resource_name = "brilho"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("brilho:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ipuxv"]
+_data = {
+&"RESET": SubResource("Animation_w8dh4"),
+&"brilho": SubResource("Animation_gle6l")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nyemy"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ssb34"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_562wq"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oiv8d"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bsl3l"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="Animation" id="Animation_ipuxv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("brilho:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_u2ba2"]
+resource_name = "brilho"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("brilho:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ttnk7"]
+_data = {
+&"RESET": SubResource("Animation_ipuxv"),
+&"brilho": SubResource("Animation_u2ba2")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_smqsf"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kbdxu"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_idkql"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_db6yg"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_brov6"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="Animation" id="Animation_01ilm"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("brilho:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_ttnk7"]
+resource_name = "brilho"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("brilho:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qjps7"]
+_data = {
+&"RESET": SubResource("Animation_01ilm"),
+&"brilho": SubResource("Animation_ttnk7")
+}
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="backgroud" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 2560.0
+offset_bottom = 1728.0001
+scale = Vector2(0.75, 0.625)
+texture = ExtResource("1_ap761")
+metadata/_edit_use_anchors_ = true
+
+[node name="titulo" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.48900002
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -269.0
+offset_top = -508.12
+offset_right = 755.0
+offset_bottom = 508.75195
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.52, 0.52)
+texture = ExtResource("2_ap761")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -83.0
+offset_top = 157.02502
+offset_right = 2498.0
+offset_bottom = 1949.0244
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.065, 0.065)
+theme_override_constants/separation = 134
+alignment = 1
+
+[node name="iniciarB" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+alignment = 1
+script = ExtResource("3_ks34g")
+
+[node name="arrowleft" type="Sprite2D" parent="VBoxContainer/iniciarB"]
+visible = false
+position = Vector2(2599.9998, 173.23035)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_pe1e7")
+
+[node name="Button" type="Button" parent="VBoxContainer/iniciarB"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/font_focus_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/font_hover_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_normal_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_focus_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_pressed_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_hover_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 0.8352941, 0, 1)
+theme_override_fonts/font = ExtResource("5_gopmp")
+theme_override_font_sizes/font_size = 500
+theme_override_styles/normal = SubResource("StyleBoxFlat_dvhws")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_21bf5")
+theme_override_styles/hover = SubResource("StyleBoxFlat_s68oa")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_dyv8x")
+theme_override_styles/focus = SubResource("StyleBoxFlat_2h4g3")
+text = "iniciar"
+
+[node name="arrowright" type="Sprite2D" parent="VBoxContainer/iniciarB"]
+visible = false
+position = Vector2(-7.88, 173.23)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_pe1e7")
+flip_h = true
+
+[node name="brilho" type="Sprite2D" parent="VBoxContainer/iniciarB"]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(1172.36, 203.556)
+scale = Vector2(4.8832808, 2.0661383)
+texture = ExtResource("6_xlca8")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="VBoxContainer/iniciarB"]
+libraries = {
+&"": SubResource("AnimationLibrary_ipuxv")
+}
+
+[node name="opçoesB" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+alignment = 1
+script = ExtResource("7_vcj8c")
+
+[node name="arrowleft" type="Sprite2D" parent="VBoxContainer/opçoesB"]
+visible = false
+position = Vector2(2904.966, 189.333)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_pe1e7")
+
+[node name="Button" type="Button" parent="VBoxContainer/opçoesB"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/font_focus_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/font_hover_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_normal_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_focus_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_pressed_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_hover_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 0.8352941, 0, 1)
+theme_override_fonts/font = ExtResource("5_gopmp")
+theme_override_font_sizes/font_size = 500
+theme_override_styles/normal = SubResource("StyleBoxFlat_nyemy")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ssb34")
+theme_override_styles/hover = SubResource("StyleBoxFlat_562wq")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_oiv8d")
+theme_override_styles/focus = SubResource("StyleBoxFlat_bsl3l")
+text = "creditos"
+
+[node name="arrowright" type="Sprite2D" parent="VBoxContainer/opçoesB"]
+visible = false
+position = Vector2(-323.0767, 185.38449)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_pe1e7")
+flip_h = true
+
+[node name="brilho" type="Sprite2D" parent="VBoxContainer/opçoesB"]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(1215.3849, 200.76875)
+scale = Vector2(5.402, 2.01)
+texture = ExtResource("6_xlca8")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="VBoxContainer/opçoesB"]
+libraries = {
+&"": SubResource("AnimationLibrary_ttnk7")
+}
+
+[node name="sairB" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+alignment = 1
+script = ExtResource("8_x07bg")
+
+[node name="arrowleft" type="Sprite2D" parent="VBoxContainer/sairB"]
+visible = false
+position = Vector2(2153.8457, 182.15329)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_pe1e7")
+
+[node name="Button" type="Button" parent="VBoxContainer/sairB"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/font_focus_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/font_hover_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_normal_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_focus_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_pressed_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_hover_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 0.8352941, 0, 1)
+theme_override_fonts/font = ExtResource("5_gopmp")
+theme_override_font_sizes/font_size = 500
+theme_override_styles/normal = SubResource("StyleBoxFlat_smqsf")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kbdxu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_idkql")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_db6yg")
+theme_override_styles/focus = SubResource("StyleBoxFlat_brov6")
+text = "sair"
+
+[node name="arrowright" type="Sprite2D" parent="VBoxContainer/sairB"]
+visible = false
+position = Vector2(476.92297, 182.15329)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_pe1e7")
+flip_h = true
+
+[node name="brilho" type="Sprite2D" parent="VBoxContainer/sairB"]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(1246.1538, 212.92273)
+scale = Vector2(3.014368, 1.369438)
+texture = ExtResource("6_xlca8")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="VBoxContainer/sairB"]
+libraries = {
+&"": SubResource("AnimationLibrary_qjps7")
+}

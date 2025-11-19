@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://d7acabrapvor"]
+
+[ext_resource type="Script" uid="uid://d3xab1dq1xppj" path="res://inimigo.gd" id="1_0b8xr"]
+[ext_resource type="Texture2D" uid="uid://ckxfr7rb7pcqh" path="res://tela de menu/seta/setadeginitiva.png" id="1_030df"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g45jm"]
+size = Vector2(48, 66)
+
+[node name="inimigo" type="CharacterBody2D"]
+script = ExtResource("1_0b8xr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_g45jm")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, 3.8146973e-06)
+scale = Vector2(0.075683594, 0.069010414)
+texture = ExtResource("1_030df")

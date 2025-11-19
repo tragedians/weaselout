@@ -1,0 +1,81 @@
+[gd_scene load_steps=6 format=3 uid="uid://bndfifaj0my2x"]
+
+[ext_resource type="Texture2D" uid="uid://dwrxuknl7ecoo" path="res://sprites/player/sapo1.png" id="1_klq5n"]
+[ext_resource type="PackedScene" uid="uid://7gxkfkfrjnv" path="res://morte.tscn" id="2_8pes2"]
+
+[sub_resource type="Animation" id="Animation_iaahx"]
+resource_name = "pular"
+length = 4.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("morte:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2, 2.01, 3, 4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-27, 28), Vector2(173, -141), Vector2(342, 0), Vector2(340, 23), Vector2(173.99997, -156), Vector2(-25, 27)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1, 2, 2.01, 3, 4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(202, -169), Vector2(372, -28), Vector2(365, -2), Vector2(199, -184), Vector2(2, -2)]
+}
+
+[sub_resource type="Animation" id="Animation_pwn1i"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("morte:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-27, 28)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_4oy2b"]
+_data = {
+&"RESET": SubResource("Animation_pwn1i"),
+&"pular": SubResource("Animation_iaahx")
+}
+
+[node name="CharacterBody2D" type="CharacterBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_klq5n")
+
+[node name="morte" parent="." instance=ExtResource("2_8pes2")]
+position = Vector2(-27, 28)
+scale = Vector2(0.985, -0.05)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_4oy2b")
+}
+autoplay = "pular"

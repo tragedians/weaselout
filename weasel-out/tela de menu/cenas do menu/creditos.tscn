@@ -1,0 +1,232 @@
+[gd_scene load_steps=14 format=3 uid="uid://cuavdavhfowwa"]
+
+[ext_resource type="Texture2D" uid="uid://ujt1wwh5ebom" path="res://tela de menu/background/huasd.png" id="1_gfnop"]
+[ext_resource type="FontFile" uid="uid://dacbv7rf0erhg" path="res://fonte/TrajanPro-Bold.otf" id="2_p3m5d"]
+[ext_resource type="Script" uid="uid://cfgc2pacy512v" path="res://tela de menu/script/script op+ºoes/menu_b.gd" id="3_62ifm"]
+[ext_resource type="Texture2D" uid="uid://ckxfr7rb7pcqh" path="res://tela de menu/seta/setadeginitiva.png" id="4_lfbpc"]
+[ext_resource type="Texture2D" uid="uid://submmbyruwys" path="res://tela de menu/brilhoDoBotao/brilho1.png" id="5_6ph1x"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3tkyw"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i0xb2"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_srp7m"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sul1v"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_svx4g"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="Animation" id="Animation_t0m36"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("brilho:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_ca5xn"]
+resource_name = "brilho"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("brilho:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_yi3ie"]
+_data = {
+&"RESET": SubResource("Animation_t0m36"),
+&"brilho": SubResource("Animation_ca5xn")
+}
+
+[node name="creditos" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="fundo" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 1921.0
+offset_bottom = 1079.0
+texture = ExtResource("1_gfnop")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -343.00006
+offset_top = -408.0
+offset_right = 817.0
+offset_bottom = -206.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.59, 0.59)
+theme_override_colors/font_color = Color(1, 0.8352941, 0, 1)
+theme_override_fonts/font = ExtResource("2_p3m5d")
+theme_override_font_sizes/font_size = 201
+text = "CREDITOS"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -106.0
+offset_top = 407.435
+offset_right = 1522.0
+offset_bottom = 674.4352
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.115, 0.115)
+theme_override_constants/separation = 164
+
+[node name="menuB" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+alignment = 1
+script = ExtResource("3_62ifm")
+
+[node name="arrowleft" type="Sprite2D" parent="VBoxContainer/menuB"]
+visible = false
+position = Vector2(1408.6956, 89.608536)
+scale = Vector2(0.29, 0.29)
+texture = ExtResource("4_lfbpc")
+
+[node name="Button" type="Button" parent="VBoxContainer/menuB"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/font_focus_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/font_hover_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_normal_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_focus_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_pressed_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_hover_color = Color(1, 0.8352941, 0, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 0.8352941, 0, 1)
+theme_override_fonts/font = ExtResource("2_p3m5d")
+theme_override_font_sizes/font_size = 266
+theme_override_styles/normal = SubResource("StyleBoxFlat_3tkyw")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_i0xb2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_srp7m")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_sul1v")
+theme_override_styles/focus = SubResource("StyleBoxFlat_svx4g")
+text = "menu
+"
+
+[node name="arrowright" type="Sprite2D" parent="VBoxContainer/menuB"]
+visible = false
+position = Vector2(225.067, 93.167)
+scale = Vector2(0.29, 0.29)
+texture = ExtResource("4_lfbpc")
+flip_h = true
+
+[node name="brilho" type="Sprite2D" parent="VBoxContainer/menuB"]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(796.25903, 106.14841)
+scale = Vector2(2.2666194, 1.2262164)
+texture = ExtResource("5_6ph1x")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="VBoxContainer/menuB"]
+libraries = {
+&"": SubResource("AnimationLibrary_yi3ie")
+}
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -429.84998
+offset_top = -276.615
+offset_right = 2079.15
+offset_bottom = 1619.3853
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.335, 0.335)
+theme_override_constants/separation = 79
+alignment = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.8352941, 0, 1)
+theme_override_fonts/font = ExtResource("2_p3m5d")
+theme_override_font_sizes/font_size = 156
+text = "NICOLAS LEON (2JOD)"
+
+[node name="SOPHIA GUIDI 1" type="Label" parent="VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.8352941, 0, 1)
+theme_override_fonts/font = ExtResource("2_p3m5d")
+theme_override_font_sizes/font_size = 156
+text = "SOPHIA GUIDI (1JOD)"
+
+[node name="Label3" type="Label" parent="VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.8352941, 0, 1)
+theme_override_fonts/font = ExtResource("2_p3m5d")
+theme_override_font_sizes/font_size = 156
+text = "THAYELLE VERÔNICA"
+
+[node name="Label4" type="Label" parent="VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.8352941, 0, 1)
+theme_override_fonts/font = ExtResource("2_p3m5d")
+theme_override_font_sizes/font_size = 156
+text = "PEDRO HENRIQUE (2JOD)"
+
+[node name="Label5" type="Label" parent="VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.8352941, 0, 1)
+theme_override_fonts/font = ExtResource("2_p3m5d")
+theme_override_font_sizes/font_size = 156
+text = "PIETRO IZAR LAGO (2JOD)"
+
+[node name="Label6" type="Label" parent="VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.8352941, 0, 1)
+theme_override_fonts/font = ExtResource("2_p3m5d")
+theme_override_font_sizes/font_size = 156
+text = "MOSS GOMES (3DS)"
+
+[node name="Label7" type="Label" parent="VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.8352941, 0, 1)
+theme_override_fonts/font = ExtResource("2_p3m5d")
+theme_override_font_sizes/font_size = 156
+text = "NICOLI TIEMI DA SILVA (3DS)"

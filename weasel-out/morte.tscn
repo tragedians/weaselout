@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://7gxkfkfrjnv"]
+
+[ext_resource type="Script" uid="uid://b2tnipuso2m2n" path="res://morte.gd" id="1_6or3w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mjo66"]
+size = Vector2(51, 1082)
+
+[node name="morte" type="Area2D"]
+script = ExtResource("1_6or3w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(25.5, 541)
+shape = SubResource("RectangleShape2D_mjo66")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
